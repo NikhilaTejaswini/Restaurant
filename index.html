@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeadGen Restaurant – Delicious Breakfast</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <img src="images/logo/logo-white.png" alt="LeadGen Logo" class="logo-img" />
+      </a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#chefs">Chefs</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+        <a href="#book" class="btn-book">Book Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#chefs">Chefs</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+      <a href="#book" class="btn-book-mobile">Book Now</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO SLIDER ===== -->
+  <section class="hero" id="home">
+    <div class="slides">
+      <!-- Slide 1 -->
+      <div class="slide active" style="background-image: url('images/background/hero-bg3.jpg')">
+        <div class="slide-content">
+          <h1>Delicious<br/>Breakfast</h1>
+          <p>A culinary journey crafted with passion and the finest ingredients. Every bite tells a story worth savoring.</p>
+          <a href="#menu" class="btn-outline">Discover Menu</a>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="slide" style="background-image: url('images/background/agency-slider-04.jpg')">
+        <div class="slide-content">
+          <h1>Exquisite<br/>Flavours</h1>
+          <p>From farm to table, we bring you the freshest ingredients prepared with timeless culinary artistry.</p>
+          <a href="#menu" class="btn-outline">Discover Menu</a>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="slide" style="background-image: url('images/background/hero-bg9.jpg')">
+        <div class="slide-content">
+          <h1>Fine Dining<br/>Experience</h1>
+          <p>Reserve your table and indulge in an unforgettable gastronomic adventure tonight.</p>
+          <a href="#book" class="btn-outline">Book a Table</a>
+        </div>
+      </div>
+    </div>
+    <div class="slider-dots">
+      <button class="dot active" data-index="0"></button>
+      <button class="dot" data-index="1"></button>
+      <button class="dot" data-index="2"></button>
+    </div>
+    <button class="slider-arrow prev" id="prevSlide">&#8249;</button>
+    <button class="slider-arrow next" id="nextSlide">&#8250;</button>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section-pad" id="about">
+    <div class="container about-grid">
+      <div class="about-images">
+        <img src="images/agency-content-img01.jpg" alt="Food 1" class="about-img-main" />
+        <div class="about-img-group">
+          <img src="images/agency-content-img02.jpg" alt="Food 2" />
+          <img src="images/agency-content-img03.jpg" alt="Food 3" />
+        </div>
+      </div>
+      <div class="about-text">
+        <h2>The best food in town at one of the best locations!!!</h2>
+        <p class="highlight-text">We are dedicated to bringing you the finest culinary experience, crafted from locally sourced, seasonal ingredients.</p>
+        <p>Our kitchen is led by world-class chefs who blend traditional recipes with modern techniques. Every dish is a masterpiece, prepared with love and served with elegance. We believe that great food is the heart of every cherished memory.</p>
+        <a href="#menu" class="btn-primary">Explore Menu <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section-pad" id="services">
+    <div class="container">
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><img src="images/icons/restaurant-service-icon02.png" alt="Breakfast" /></div>
+          <h4>Breakfast</h4>
+          <p>Start your day with our freshly prepared morning dishes crafted from seasonal produce.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><img src="images/icons/restaurant-service-icon03.png" alt="Lunch" /></div>
+          <h4>Lunch</h4>
+          <p>Midday feasts combining comfort and creativity for every palate and preference.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><img src="images/icons/restaurant-service-icon04.png" alt="Dinner" /></div>
+          <h4>Dinner</h4>
+          <p>An elegant evening dining experience with our signature dishes and fine wine pairings.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 60 60" width="52" height="52" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="18" width="16" height="24" rx="3" stroke="#b8974a" stroke-width="2"/>
+              <rect x="36" y="18" width="16" height="24" rx="3" stroke="#b8974a" stroke-width="2"/>
+              <path d="M24 30h12" stroke="#b8974a" stroke-width="2"/>
+              <circle cx="30" cy="10" r="4" stroke="#b8974a" stroke-width="2"/>
+            </svg>
+          </div>
+          <h4>Drinks</h4>
+          <p>From craft cocktails to curated wines and freshly squeezed juices for every mood.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPECIALTY / CTA ===== -->
+  <section class="specialty" id="specialty">
+    <div class="specialty-text">
+      <div class="specialty-inner">
+        <div class="specialty-label">
+          <svg viewBox="0 0 50 50" width="48" height="48" fill="none"><path d="M25 5 C25 5 15 15 15 27 C15 33 19.5 38 25 38 C30.5 38 35 33 35 27 C35 15 25 5 25 5Z" stroke="#b8974a" stroke-width="1.5" fill="none"/><path d="M18 26 Q25 20 32 26" stroke="#b8974a" stroke-width="1.5" fill="none"/><rect x="18" y="40" width="14" height="3" rx="1.5" stroke="#b8974a" stroke-width="1.5"/></svg>
+          <span>Specialty of the Restaurant</span>
+        </div>
+        <h2>Discover Our Tasty Meals</h2>
+        <p>Our culinary heritage spans generations. We pride ourselves on recipes that have stood the test of time, adapted with modern flair for today's discerning palate. Every visit promises a new discovery.</p>
+        <a href="#book" class="btn-gold">Book a Table <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="specialty-image">
+      <img src="images/background/restaurant-about-bg.jpg" alt="Specialty Dish" />
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu section-pad" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <h2>Main Menu</h2>
+        <p>Our menu is a celebration of the world's finest flavours, thoughtfully curated and prepared with the utmost care using only the freshest, highest quality ingredients.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="starters">
+          <svg viewBox="0 0 40 40" width="28" height="28"><circle cx="20" cy="20" r="15" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M13 20 Q20 12 27 20 Q20 28 13 20Z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+          Starters
+        </button>
+        <button class="tab-btn" data-tab="meat">
+          <svg viewBox="0 0 40 40" width="28" height="28"><path d="M10 28 Q15 10 30 15 Q35 30 20 32 Q12 33 10 28Z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+          Meat
+        </button>
+        <button class="tab-btn" data-tab="fish">
+          <svg viewBox="0 0 40 40" width="28" height="28"><path d="M8 20 Q20 8 32 20 Q20 32 8 20Z" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="27" cy="17" r="2" fill="currentColor"/></svg>
+          Fish
+        </button>
+        <button class="tab-btn" data-tab="vegetarian">
+          <svg viewBox="0 0 40 40" width="28" height="28"><path d="M20 30 Q10 20 12 10 Q22 8 28 15 Q35 22 20 30Z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+          Vegetarian
+        </button>
+        <button class="tab-btn" data-tab="dessert">
+          <svg viewBox="0 0 40 40" width="28" height="28"><rect x="10" y="18" width="20" height="12" rx="3" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M14 18 Q14 8 20 8 Q26 8 26 18" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+          Dessert
+        </button>
+        <button class="tab-btn" data-tab="drinks">
+          <svg viewBox="0 0 40 40" width="28" height="28"><path d="M14 10 L12 30 Q12 32 20 32 Q28 32 28 30 L26 10Z" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M14 18 L26 18" stroke="currentColor" stroke-width="1.5"/></svg>
+          Drinks
+        </button>
+      </div>
+
+      <div class="menu-content active" id="starters">
+        <div class="menu-grid">
+          <div class="menu-item"><div class="menu-item-info"><h5>Green Salad</h5><p>Fresh garden greens tossed with our house dressing, cherry tomatoes and croutons.</p></div><span class="price">$12.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Appeteaser Platter</h5><p>A generous selection of artisan cured meats, olives, cheeses and toasted breads.</p></div><span class="price">$23.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Eggs Any Style</h5><p>Farm-fresh eggs prepared to your preference with herbs and seasonal accompaniments.</p></div><span class="price">$23.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Spicy Mixed Olives</h5><p>Hand-picked Mediterranean olives marinated in chili, garlic and fresh herbs.</p></div><span class="price">$53.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Chicken Wings</h5><p>Crispy golden wings with our signature sauce and a side of blue cheese dip.</p></div><span class="price">$45.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Wing Roulette</h5><p>Six wings, six sauces – a delicious game of chance for the adventurous diner.</p></div><span class="price">$25.00</span></div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="meat">
+        <div class="menu-grid">
+          <div class="menu-item"><div class="menu-item-info"><h5>Prime Ribeye Steak</h5><p>28-day aged ribeye with truffle butter, roasted garlic and hand-cut fries.</p></div><span class="price">$65.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Lamb Rack</h5><p>Herb-crusted rack of lamb with rosemary jus and creamy polenta.</p></div><span class="price">$58.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Grilled Chicken</h5><p>Free-range chicken breast with lemon thyme marinade and seasonal vegetables.</p></div><span class="price">$38.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Beef Tenderloin</h5><p>Slow-cooked beef tenderloin with red wine reduction and mashed potatoes.</p></div><span class="price">$72.00</span></div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="fish">
+        <div class="menu-grid">
+          <div class="menu-item"><div class="menu-item-info"><h5>Pan-Seared Salmon</h5><p>Atlantic salmon fillet with lemon butter sauce, capers and wilted spinach.</p></div><span class="price">$42.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Sea Bass Fillet</h5><p>Crispy skin sea bass with saffron risotto and citrus beurre blanc.</p></div><span class="price">$48.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Prawn Linguine</h5><p>Fresh tiger prawns with linguine, cherry tomatoes and white wine sauce.</p></div><span class="price">$36.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Grilled Tuna Steak</h5><p>Line-caught tuna with wasabi cream, sesame noodles and pickled ginger.</p></div><span class="price">$50.00</span></div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="vegetarian">
+        <div class="menu-grid">
+          <div class="menu-item"><div class="menu-item-info"><h5>Truffle Risotto</h5><p>Creamy Arborio rice with black truffle, Parmesan and fresh thyme.</p></div><span class="price">$34.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Mushroom Wellington</h5><p>Wild mushroom and spinach parcel in golden puff pastry with red wine jus.</p></div><span class="price">$30.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Roasted Aubergine</h5><p>Char-grilled aubergine with harissa yoghurt, pomegranate and mint.</p></div><span class="price">$28.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Veggie Burger</h5><p>House-made black bean patty with avocado, caramelised onion and brioche bun.</p></div><span class="price">$22.00</span></div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="dessert">
+        <div class="menu-grid">
+          <div class="menu-item"><div class="menu-item-info"><h5>Crème Brûlée</h5><p>Classic vanilla custard with a perfectly caramelised sugar crust.</p></div><span class="price">$14.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Chocolate Fondant</h5><p>Warm dark chocolate cake with a molten centre and vanilla bean ice cream.</p></div><span class="price">$16.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Lemon Tart</h5><p>Zesty lemon curd in a buttery pastry shell with raspberry coulis and cream.</p></div><span class="price">$13.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Tiramisu</h5><p>Traditional Italian dessert with espresso-soaked sponge and mascarpone.</p></div><span class="price">$15.00</span></div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="drinks">
+        <div class="menu-grid">
+          <div class="menu-item"><div class="menu-item-info"><h5>House Red Wine</h5><p>A bold and fruity Malbec from Mendoza with notes of plum and chocolate.</p></div><span class="price">$12.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Craft Cocktails</h5><p>Seasonal cocktails crafted by our expert mixologists using premium spirits.</p></div><span class="price">$18.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Fresh Juices</h5><p>Cold-pressed seasonal fruit and vegetable juices, full of vitality.</p></div><span class="price">$8.00</span></div>
+          <div class="menu-item"><div class="menu-item-info"><h5>Artisan Coffee</h5><p>Single-origin beans roasted in-house, served as espresso or filter.</p></div><span class="price">$6.00</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section-pad" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <h2>Food Gallery</h2>
+        <p>A visual feast — each image captures the artistry and passion behind every dish we serve.</p>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall"><img src="images/agency-work-02.jpg" alt="Gallery 1" /></div>
+      <div class="gallery-item"><img src="images/agency-work-06.jpg" alt="Gallery 2" /></div>
+      <div class="gallery-item"><img src="images/agency-work-08.jpg" alt="Gallery 3" /></div>
+      <div class="gallery-item"><img src="images/agency-work-13.jpg" alt="Gallery 4" /></div>
+      <div class="gallery-item tall"><img src="images/agency-work-14.jpg" alt="Gallery 5" /></div>
+      <div class="gallery-item wide"><img src="images/content-50.jpg" alt="Gallery 6" /></div>
+    </div>
+  </section>
+
+  <!-- ===== CHEFS ===== -->
+  <section class="chefs section-pad" id="chefs">
+    <div class="container">
+      <div class="section-header">
+        <h2>Meet Our Chef</h2>
+        <p>Behind every extraordinary dish is an extraordinary person — passionate, creative and relentlessly dedicated to perfection.</p>
+      </div>
+      <div class="chef-carousel">
+        <div class="chef-card active">
+          <div class="chef-info">
+            <h3>Jeremy Dupont</h3>
+            <span class="chef-title">Executive Chef</span>
+            <p>Jeremy brings over 20 years of fine dining experience from three-Michelin-starred kitchens in Paris and London. His philosophy centres on honest cooking that celebrates the best of each season.</p>
+            <p>A lifelong student of gastronomy, he continues to push boundaries while respecting culinary tradition — creating dishes that tell a story with every bite.</p>
+            <div class="chef-signature">Gustave Péron</div>
+          </div>
+          <div class="chef-photo">
+            <img src="images/restaurant-chef-01.jpg" alt="Jeremy Dupont" />
+          </div>
+        </div>
+      </div>
+      <div class="chef-dots">
+        <button class="chef-dot active"></button>
+        <button class="chef-dot"></button>
+        <button class="chef-dot"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS STRIP ===== -->
+  <div class="stats-strip">
+    <div class="stat"><span class="stat-num" data-target="250">0</span><span>+</span><p>Dishes on Menu</p></div>
+    <div class="stat"><span class="stat-num" data-target="15">0</span><span>+</span><p>Expert Chefs</p></div>
+    <div class="stat"><span class="stat-num" data-target="8000">0</span><span>+</span><p>Happy Guests</p></div>
+    <div class="stat"><span class="stat-num" data-target="12">0</span><span>+</span><p>Years of Excellence</p></div>
+  </div>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner" style="background-image: url('images/background/restaurant-menu-bg.jpg')">
+    <div class="cta-overlay"></div>
+    <div class="cta-content">
+      <h2>Amazing restaurant — come and experience inspired cooking!</h2>
+      <a href="#book" class="btn-gold">Book a Table</a>
+    </div>
+  </section>
+
+  <!-- ===== BLOG ===== -->
+  <section class="blog section-pad" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Blog</h2>
+        <p>Stories, recipes, and behind-the-scenes glimpses from our kitchen to your table.</p>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-img"><img src="images/agency-work-08.jpg" alt="Blog 1" /></div>
+          <div class="blog-body">
+            <h5>Warm Hummus With Spiced Lamb</h5>
+            <p>Discover the rich flavours of our signature hummus dish, topped with slow-braised spiced lamb and toasted pine nuts.</p>
+            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img"><img src="images/agency-work-06.jpg" alt="Blog 2" /></div>
+          <div class="blog-body">
+            <h5>Scratch Made Moscow Mules</h5>
+            <p>Our bar team shares the secrets behind crafting the perfect Moscow Mule using house-made ginger beer and premium vodka.</p>
+            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img"><img src="images/agency-work-13.jpg" alt="Blog 3" /></div>
+          <div class="blog-body">
+            <h5>Crumb Topped Apple Slab Pie</h5>
+            <p>A family favourite reimagined for the restaurant — layers of spiced apple beneath a buttery crumble topping served warm.</p>
+            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIAL / FEEDBACK ===== -->
+  <section class="testimonial">
+    <div class="testimonial-left">
+      <div class="testimonial-text">
+        <h2>Enjoyed the meal &amp; friendly service!</h2>
+        <p class="sub">We offer a wide variety of dining experiences to delight every guest.</p>
+        <p>Our passionate team goes above and beyond to ensure that every visit is memorable. From the moment you walk in, you're treated like family — with warmth, attentiveness and a genuine love for great food.</p>
+        <a href="#book" class="btn-gold">Book a Table</a>
+      </div>
+    </div>
+    <div class="testimonial-right">
+      <img src="images/content-50.jpg" alt="Dessert" />
+    </div>
+  </section>
+
+  <!-- ===== CONTACT STRIP ===== -->
+  <div class="contact-strip">
+    <div class="contact-item">
+      <i class="fas fa-map-marker-alt"></i>
+      <h6>Contact Address</h6>
+      <p>301 The Greenhouse, Custard Factory, London, E2 8DY.</p>
+    </div>
+    <div class="contact-item">
+      <i class="fas fa-phone"></i>
+      <h6>Call Us Today!</h6>
+      <p>(M) +44 (0) 123 456 7890<br/>(O) +44 (0) 123 456 7890</p>
+    </div>
+    <div class="contact-item">
+      <i class="fas fa-envelope"></i>
+      <h6>Email</h6>
+      <p>no-reply@domain.com<br/>help@domain.com</p>
+    </div>
+    <div class="contact-item">
+      <i class="fas fa-clock"></i>
+      <h6>Opening Hour</h6>
+      <p>Mon to Sat – 9 AM to 11 PM<br/>Sunday 8 AM to 12 PM</p>
+    </div>
+  </div>
+
+  <!-- ===== BOOK A TABLE ===== -->
+  <section class="book-section" id="book" style="background-image: url('images/background/fitness-about-bg.jpg')">
+    <div class="book-overlay"></div>
+    <div class="book-inner">
+      <h2>Book a Table</h2>
+      <p>Reserve your spot and let us take care of the rest. We look forward to welcoming you.</p>
+      <div class="book-form">
+        <input type="text" placeholder="Your Name" />
+        <input type="email" placeholder="Your Email" />
+        <textarea placeholder="Your Message" rows="4"></textarea>
+        <button class="btn-gold" onclick="handleBooking(this)">Book Table</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <img src="images/logo/logo-white.png" alt="LeadGen" />
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms and Conditions</a>
+        <a href="#">Legal</a>
+      </div>
+      <p>© 2024 LeadGen. Proudly crafted with passion.</p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
